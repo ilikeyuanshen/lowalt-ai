@@ -1,0 +1,11 @@
+{
+    "name": "lowalt-ai",
+    // 边缘函数入口：用它处理 /api/* 请求（以及需要时兜底 SPA）
+    "entry": "./edge/index.ts",
+    // 前端静态产物目录：Vite build 输出 dist
+    "assets": {
+      "directory": "./dist",
+      "notFoundStrategy": "singlePageApplication"
+    }
+  }
+  
